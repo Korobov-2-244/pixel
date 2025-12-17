@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pixel Battle (20×20)</h1>
+    <p>Кликни на пиксель → выбери цвет → подтверди транзакцию в MetaMask</p>
+    
+    <button id="connectBtn">Подключить MetaMask</button>
+    <p id="accountDisplay"></p>
+
+    <div class="controls">
+      <label>Цвет:</label>
+      <button class="color-btn" data-color="1" style="background:#ff4444;">Красный</button>
+      <button class="color-btn" data-color="2" style="background:#ffff44;">Жёлтый</button>
+      <button class="color-btn" data-color="3" style="background:#44ff44;">Зелёный</button>
+      <button class="color-btn" data-color="4" style="background:#4444ff;">Синий</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <p id="status"></p>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.11.0/ethers.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
